@@ -1,5 +1,5 @@
 <div id="panel-S3-C2-AC4" class="ac-tableau">
-    <h3 class="accent" style="margin-bottom:1.5rem;">AC4 : Réduire l'impact environnemental et sociétal</h3>
+    <h3 class="titre-ac">AC4 : Réduire l'impact environnemental et sociétal</h3>
     <div class="grille-bilan">
         <div class="cellule-statut statut-non">
             <span class="statut-label statut-label-non">Non Acquis</span>
@@ -30,7 +30,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources"></td>
             <td class="cellule-description">Je n'y fais pas vraiment attention quand je programme.</td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
                 
             </td>
         </tr>

@@ -1,103 +1,106 @@
 <!-- Panels S5 -->
                     <div id="panel-S5-1" class="bloc-3d masque">
-                        <h3 class="accent" style="margin-bottom:1.5rem;">S5 - Réaliser</h3>
+                        <h3 class="titre-ac">S5 - Réaliser</h3>
+                        <p class="contexte-ac">Traces issues de mon stage chez <b>Tempora</b> (développement d'une application de prise de rendez-vous) et de mon alternance chez <b>Lcom</b> (intégration de sites clients).</p> <!-- TODO rapport : compléter les statuts -->
                         <div class="grille-bilan">
                             <div class="cellule-statut statut-non">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--rouge-erreur); text-transform:uppercase;">Non Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-non">Non Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-cours">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--ambre-alerte); text-transform:uppercase;">En cours</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-cours">En cours</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-acquis">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--vert-succes); text-transform:uppercase;">Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-acquis">Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                         </div>
                     </div>
                     <div id="panel-S5-2" class="bloc-3d masque">
-                        <h3 class="accent" style="margin-bottom:1.5rem;">S5 - Optimiser</h3>
+                        <h3 class="titre-ac">S5 - Optimiser</h3>
                         <div class="grille-bilan">
                             <div class="cellule-statut statut-non">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--rouge-erreur); text-transform:uppercase;">Non Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-non">Non Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-cours">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--ambre-alerte); text-transform:uppercase;">En cours</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-cours">En cours</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-acquis">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--vert-succes); text-transform:uppercase;">Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-acquis">Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                         </div>
                     </div>
                     <div id="panel-S5-3" class="bloc-3d masque">
-                        <h3 class="accent" style="margin-bottom:1.5rem;">S5 - Administrer</h3>
+                        <h3 class="titre-ac">S5 - Administrer</h3>
                         <div class="grille-bilan">
                             <div class="cellule-statut statut-non">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--rouge-erreur); text-transform:uppercase;">Non Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-non">Non Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-cours">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--ambre-alerte); text-transform:uppercase;">En cours</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-cours">En cours</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-acquis">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--vert-succes); text-transform:uppercase;">Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-acquis">Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                         </div>
                     </div>
                     <div id="panel-S5-4" class="bloc-3d masque">
-                        <h3 class="accent" style="margin-bottom:1.5rem;">S5 - Gérer</h3>
+                        <h3 class="titre-ac">S5 - Gérer</h3>
                         <div class="grille-bilan">
                             <div class="cellule-statut statut-non">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--rouge-erreur); text-transform:uppercase;">Non Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-non">Non Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-cours">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--ambre-alerte); text-transform:uppercase;">En cours</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-cours">En cours</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-acquis">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--vert-succes); text-transform:uppercase;">Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-acquis">Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                         </div>
                     </div>
                     <div id="panel-S5-5" class="bloc-3d masque">
-                        <h3 class="accent" style="margin-bottom:1.5rem;">S5 - Conduire</h3>
+                        <h3 class="titre-ac">S5 - Conduire</h3>
+                        <p class="contexte-ac">Traces issues de la conduite du projet de prise de rendez-vous pendant mon stage chez <b>Tempora</b>.</p> <!-- TODO rapport : compléter les statuts -->
                         <div class="grille-bilan">
                             <div class="cellule-statut statut-non">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--rouge-erreur); text-transform:uppercase;">Non Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-non">Non Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-cours">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--ambre-alerte); text-transform:uppercase;">En cours</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-cours">En cours</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-acquis">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--vert-succes); text-transform:uppercase;">Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-acquis">Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                         </div>
                     </div>
                     <div id="panel-S5-6" class="bloc-3d masque">
-                        <h3 class="accent" style="margin-bottom:1.5rem;">S5 - Collaborer</h3>
+                        <h3 class="titre-ac">S5 - Collaborer</h3>
+                        <p class="contexte-ac">Traces issues du travail en équipe au sein de <b>Tempora</b> et de l'agence <b>Lcom</b>.</p> <!-- TODO rapport : compléter les statuts -->
                         <div class="grille-bilan">
                             <div class="cellule-statut statut-non">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--rouge-erreur); text-transform:uppercase;">Non Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-non">Non Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-cours">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--ambre-alerte); text-transform:uppercase;">En cours</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-cours">En cours</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                             <div class="cellule-statut statut-acquis">
-                                <span style="font-size:0.6rem; font-weight:900; color:var(--vert-succes); text-transform:uppercase;">Acquis</span>
-                                <ul style="font-size:0.8rem; margin-top:1rem; font-style:italic; list-style:none;"><li>Point à définir...</li></ul>
+                                <span class="statut-label statut-label-acquis">Acquis</span>
+                                <ul class="statut-items"><li>Point à définir...</li></ul>
                             </div>
                         </div>
                     </div>

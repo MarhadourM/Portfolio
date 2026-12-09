@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maquettes — style simple</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, system-ui, sans-serif; background: #e9e9ec; color: #1a1a1a; padding: 32px 16px; line-height: 1.6; }
+  .intro { max-width: 1100px; margin: 0 auto 24px; }
+  .intro h1 { font-size: 22px; font-weight: 600; }
+  .intro p { color: #555; font-size: 15px; }
+  .switch { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .switch button { font: inherit; font-size: 14px; padding: 6px 14px; border: 1px solid #bbb; background: #fff; border-radius: 6px; cursor: pointer; }
+  .switch button.on { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+  .variante-titre { max-width: 1100px; margin: 40px auto 12px; font-size: 18px; font-weight: 600; }
+  .ecran { max-width: 1100px; margin: 0 auto; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,.08); transition: max-width .3s; }
+  body.mobile .ecran { max-width: 390px; }
+
+  /* ===== Structure commune (base.css) ===== */
+  .site { background: var(--fond); color: var(--texte); font-size: 16px; }
+  .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 32px; border-bottom: 1px solid var(--bordure); background: var(--fond); flex-wrap: wrap; }
+  .nav .logo { font-weight: 600; color: var(--accent); text-decoration: none; }
+  .nav ul { list-style: none; display: flex; gap: 24px; flex-wrap: wrap; }
+  .nav a { color: var(--texte-2); text-decoration: none; font-size: 15px; padding-bottom: 4px; }
+  .nav a.actif { color: var(--accent); border-bottom: 2px solid var(--accent); }
+  .contenu { max-width: 960px; margin: 0 auto; padding: 48px 32px; }
+  section + section { margin-top: 56px; }
+  h2.titre { font-family: var(--police-titre); font-size: 26px; font-weight: 600; margin-bottom: 20px; }
+  .hero { display: grid; grid-template-columns: 160px 1fr; gap: 32px; align-items: center; }
+  .photo { width: 160px; height: 160px; background: var(--bordure); border-radius: var(--rayon-photo); display: grid; place-items: center; color: var(--texte-2); font-size: 13px; }
+  .sur-titre { color: var(--accent); font-size: 14px; font-weight: 500; }
+  .hero h1 { font-family: var(--police-titre); font-size: 34px; font-weight: 600; line-height: 1.2; margin: 6px 0 12px; }
+  .hero p { color: var(--texte-2); font-size: 17px; max-width: 560px; }
+  .boutons { margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 10px 18px; border-radius: 6px; font-size: 15px; font-weight: 500; text-decoration: none; }
+  .btn-plein { background: var(--accent); color: #fff; }
+  .btn-contour { border: 1px solid var(--bordure-forte); color: var(--texte); }
+  .groupes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .groupe { background: var(--carte); border: 1px solid var(--bordure); border-radius: 8px; padding: 18px; }
+  .groupe h3 { font-size: 15px; font-weight: 600; margin-bottom: 10px; }
+  .puces span { display: inline-block; font-size: 13px; padding: 3px 10px; border-radius: 999px; background: var(--accent-clair); color: var(--accent-fonce); margin: 0 6px 6px 0; }
+  .puces small { color: var(--texte-2); font-size: 12px; }
+  .xp { display: grid; gap: 14px; }
+  .xp-item { background: var(--carte); border: 1px solid var(--bordure); border-left: 3px solid var(--accent); padding: 16px 20px; }
+  .xp-item.secondaire { border-left-color: var(--bordure-forte); }
+  .xp-item .date { font-size: 13px; color: var(--texte-2); }
+  .xp-item h3 { font-size: 17px; font-weight: 600; }
+  .xp-item p { color: var(--texte-2); font-size: 15px; }
+  .ac h3 { font-size: 17px; font-weight: 600; margin-bottom: 14px; }
+  .bilan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .statut { background: var(--carte); border: 1px solid var(--bordure); border-top: 4px solid var(--c); padding: 14px 16px; }
+  .statut b { display: block; color: var(--c); font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+  .statut ul { padding-left: 18px; font-size: 14px; color: var(--texte-2); }
+  .preuve { margin-top: 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; border: 1px solid var(--bordure); background: var(--carte); font-size: 14px; flex-wrap: wrap; }
+  .tag { font-size: 12px; padding: 2px 8px; border-radius: 4px; background: var(--accent-clair); color: var(--accent-fonce); margin-right: 8px; }
+  .lien { color: var(--accent); font-weight: 500; text-decoration: none; font-size: 14px; }
+  .projets { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .projet { background: var(--carte); border: 1px solid var(--bordure); border-radius: 8px; overflow: hidden; }
+  .projet .img { height: 140px; background: var(--bordure); display: grid; place-items: center; color: var(--texte-2); font-size: 13px; }
+  .projet .corps { padding: 16px 18px; }
+  .projet h3 { font-size: 17px; font-weight: 600; }
+  .projet p { font-size: 14px; color: var(--texte-2); margin: 4px 0 10px; }
+  .pied { border-top: 1px solid var(--bordure); padding: 20px 32px; font-size: 13px; color: var(--texte-2); text-align: center; }
+
+  /* Mobile (simulé ou réel) */
+  body.mobile .nav, body.mobile .contenu { padding-left: 16px; padding-right: 16px; }
+  body.mobile .nav ul { gap: 14px; }
+  body.mobile .hero, body.mobile .groupes, body.mobile .bilan, body.mobile .projets { grid-template-columns: 1fr; }
+  body.mobile .photo { width: 110px; height: 110px; }
+  body.mobile .hero h1 { font-size: 28px; }
+  @media (max-width: 700px) {
+    .nav, .contenu { padding-left: 16px; padding-right: 16px; }
+    .hero, .groupes, .bilan, .projets { grid-template-columns: 1fr; }
+    .photo { width: 110px; height: 110px; }
+  }
+
+  /* ===== Thème A : blanc et bleu ===== */
+  .theme-a {
+    --fond: #ffffff; --carte: #ffffff; --texte: #111827; --texte-2: #4b5563;
+    --bordure: #e5e7eb; --bordure-forte: #d1d5db;
+    --accent: #1d4ed8; --accent-clair: #eff6ff; --accent-fonce: #1e3a8a;
+    --police-titre: Inter, system-ui, sans-serif; --rayon-photo: 50%;
+    --rouge: #b91c1c; --ambre: #b45309; --vert: #15803d;
+  }
+  .theme-a .contenu { background: #fff; }
+  .theme-a .groupe, .theme-a .statut, .theme-a .preuve, .theme-a .xp-item { background: #f9fafb; }
+
+  /* ===== Thème B : crème et vert sapin ===== */
+  .theme-b {
+    --fond: #faf8f3; --carte: #ffffff; --texte: #1f2a24; --texte-2: #5b6660;
+    --bordure: #e7e2d6; --bordure-forte: #cfc8b8;
+    --accent: #1f5f46; --accent-clair: #e6f0ea; --accent-fonce: #154532;
+    --police-titre: "Source Serif 4", Georgia, serif; --rayon-photo: 12px;
+    --rouge: #b42318; --ambre: #a16207; --vert: #1f5f46;
+  }
+  .rouge { --c: var(--rouge); } .ambre { --c: var(--ambre); } .vert { --c: var(--vert); }
+</style>
+</head>
+<body>
+
+<div class="intro">
+  <h1>Maquettes du style « simple »</h1>
+  <p>Deux variantes avec exactement le même contenu. Seules les couleurs, la police des titres et quelques détails changent. Le contenu (Lcom, Tempora, AC) est provisoire.</p>
+  <div class="switch">
+    <button id="b-desk" class="on" onclick="setMode(false)">Affichage ordinateur</button>
+    <button id="b-mob" onclick="setMode(true)">Affichage mobile</button>
+  </div>
+</div>
+
+<!-- ==================== VARIANTE A ==================== -->
+<h2 class="variante-titre">Variante A — blanc et bleu</h2>
+<div class="ecran">
+<div class="site theme-a" id="va"></div>
+</div>
+
+<!-- ==================== VARIANTE B ==================== -->
+<h2 class="variante-titre">Variante B — crème et vert sapin</h2>
+<div class="ecran">
+<div class="site theme-b" id="vb"></div>
+</div>
+
+<template id="page">
+  <nav class="nav">
+    <a href="#" class="logo">Matthieu Marhadour</a>
+    <ul>
+      <li><a href="#" class="actif">Accueil</a></li>
+      <li><a href="#">Compétences</a></li>
+      <li><a href="#">Projets</a></li>
+      <li><a href="#">Parcours</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="contenu">
+    <section class="hero">
+      <div class="photo">photo</div>
+      <div>
+        <span class="sur-titre">BUT Informatique · Alternant intégrateur web chez Lcom</span>
+        <h1>Bonjour, je suis Matthieu Marhadour</h1>
+        <p>Je conçois et intègre des sites et applications web, de la maquette jusqu'à la mise en ligne.</p>
+        <div class="boutons">
+          <a href="#" class="btn btn-plein">Voir mes compétences</a>
+          <a href="#" class="btn btn-contour">Télécharger mon CV</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="titre">Profil technique</h2>
+      <div class="groupes">
+        <div class="groupe"><h3>Front-end</h3><div class="puces"><span>HTML / CSS</span><span>JavaScript</span><span>Intégration responsive</span></div><small>Alternance Lcom · IUT</small></div>
+        <div class="groupe"><h3>Back-end</h3><div class="puces"><span>PHP</span><span>SQL</span><span>Architecture MVC</span></div><small>Stage Tempora · IUT</small></div>
+        <div class="groupe"><h3>Outils</h3><div class="puces"><span>Git</span><span>Figma</span><span>Déploiement serveur</span></div><small>Lcom · Tempora · IUT</small></div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="titre">Expériences</h2>
+      <div class="xp">
+        <div class="xp-item"><span class="date">2025 — aujourd'hui · Alternance</span><h3>Intégrateur web — Lcom</h3><p>Agence de communication : intégration de sites clients à partir des maquettes.</p></div>
+        <div class="xp-item secondaire"><span class="date">Stage · Brest</span><h3>Développeur — Tempora</h3><p>Application de gestion de prise de rendez-vous.</p></div>
+      </div>
+    </section>
+
+    <section class="ac">
+      <h2 class="titre">Compétences</h2>
+      <h3>C1 Réaliser — AC1 : élaborer et implémenter les spécifications</h3>
+      <div class="bilan">
+        <div class="statut rouge"><b>Non acquis</b><ul><li>Exigences mal interprétées</li></ul></div>
+        <div class="statut ambre"><b>En cours</b><ul><li>Spécifications partielles</li></ul></div>
+        <div class="statut vert"><b>Acquis</b><ul><li>Spécifications complètes et testées</li></ul></div>
+      </div>
+      <div class="preuve"><span><span class="tag">SAE</span>Cahier des charges — exigences fonctionnelles</span><a href="#" class="lien">Voir la preuve →</a></div>
+    </section>
+
+    <section>
+      <h2 class="titre">Projets</h2>
+      <div class="projets">
+        <div class="projet"><div class="img">capture EcoGestUM</div><div class="corps"><h3>EcoGestUM</h3><p>Application web de gestion du recyclage pour l'Université du Mans.</p><a href="#" class="lien">Voir le projet →</a></div></div>
+        <div class="projet"><div class="img">capture Tempora</div><div class="corps"><h3>Prise de rendez-vous — Tempora</h3><p>Application réalisée pendant mon stage à Brest.</p><a href="#" class="lien">En savoir plus →</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="pied">© 2026 · Matthieu Marhadour · BUT Informatique</footer>
+</template>
+
+<script>
+  const tpl = document.getElementById('page');
+  ['va', 'vb'].forEach(id => document.getElementById(id).appendChild(tpl.content.cloneNode(true)));
+  function setMode(mobile) {
+    document.body.classList.toggle('mobile', mobile);
+    document.getElementById('b-mob').classList.toggle('on', mobile);
+    document.getElementById('b-desk').classList.toggle('on', !mobile);
+  }
+</script>
+</body>
+</html>

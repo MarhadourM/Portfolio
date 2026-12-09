@@ -1,5 +1,5 @@
 <div id="panel-S3-C5-AC1" class="ac-tableau">
-    <h3 class="accent" style="margin-bottom:1.5rem;">AC1 : Caractériser les éléments clés du contexte et le besoin utilisateur</h3>
+    <h3 class="titre-ac">AC1 : Caractériser les éléments clés du contexte et le besoin utilisateur</h3>
     <div class="grille-bilan">
         <div class="cellule-statut statut-non">
             <span class="statut-label statut-label-non">Non Acquis</span>
@@ -30,7 +30,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">SAE</td>
             <td class="cellule-description"><strong>Cahier des charges</strong> - Objectifs généraux du projet</td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
                 <button class="bouton-apercu" onclick="ouvrirImage('/Portfolio/assets/img/obj-generaux.png')">
                     <i class="fas fa-eye"> Preuve</i>
                 </button>

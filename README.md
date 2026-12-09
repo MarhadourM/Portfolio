@@ -28,7 +28,11 @@ Ce site présente mon parcours, mes projets et les compétences du référentiel
 ├── templates/       # header.php, footer.php
 ├── pages/           # Pages du site
 │   └── semestres/   # Compétences détaillées par semestre (S3 à S6)
-├── css/  js/
+├── css/
+│   ├── base.css          # Structure et composants (commun à tous les thèmes)
+│   └── theme-simple.css  # Thème actif : variables de couleurs, polices, ombres
+├── js/
+├── maquettes/       # Maquettes et charte graphique (non utilisées par le site)
 └── assets/          # Images, CV, référentiel BUT
 ```
 

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charte graphique — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   VARIABLES DE LA CHARTE (ce bloc deviendra theme-simple.css)
+   ========================================================= */
+:root {
+  --accent: #1d4ed8;
+  --accent-clair: #eff6ff;
+  --accent-fonce: #1e3a8a;
+
+  --fond: #ffffff;
+  --fond-section: #f8faff;
+  --texte: #111827;
+  --texte-2: #4b5563;
+  --bordure: #eef0f4;
+
+  --rouge: #b91c1c;
+  --ambre: #b45309;
+  --vert: #15803d;
+
+  --police-titre: "Inter", system-ui, sans-serif;
+  --police-texte: "Source Sans 3", system-ui, sans-serif;
+  --taille-texte: 17px;
+
+  --ombre-force: 0.12;
+  --ombre: 0 6px 20px rgba(29, 78, 216, var(--ombre-force)), 0 1px 3px rgba(29, 78, 216, calc(var(--ombre-force) / 2));
+  --ombre-survol: 0 10px 28px rgba(29, 78, 216, calc(var(--ombre-force) * 1.6));
+  --rayon: 14px;
+}
+
+/* ============ BASE ============ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--police-texte); font-size: var(--taille-texte); line-height: 1.65; color: var(--texte); background: var(--fond); }
+a { color: inherit; }
+
+h1, h2, h3 { font-family: var(--police-titre); text-transform: uppercase; color: var(--texte); line-height: 1.2; }
+h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: 0.02em; }
+h2 { font-size: 1.35rem; font-weight: 700; letter-spacing: 0.06em; }
+h3 { font-size: 0.95rem; font-weight: 600; letter-spacing: 0.08em; }
+h1 .accent, h2 .accent { color: var(--accent); }
+
+/* ============ COMPOSANTS ============ */
+.btn { display: inline-flex; align-items: center; gap: 8px; font-family: var(--police-titre); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; padding: 12px 22px; border-radius: 999px; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: transform .15s, box-shadow .15s; }
+.btn-plein { background: var(--accent); color: #fff; box-shadow: var(--ombre); }
+.btn-plein:hover { transform: translateY(-2px); box-shadow: var(--ombre-survol); }
+.btn-contour { background: #fff; color: var(--accent); border-color: var(--bordure); box-shadow: var(--ombre); }
+.btn-contour:hover { transform: translateY(-2px); }
+
+.lien { color: var(--accent); font-weight: 600; text-decoration: none; border-bottom: 1px solid transparent; }
+.lien:hover { border-bottom-color: var(--accent); }
+
+.tuile { background: #fff; border: 1px solid var(--bordure); border-radius: var(--rayon); box-shadow: var(--ombre); padding: 24px; transition: transform .2s, box-shadow .2s; }
+.tuile:hover { transform: translateY(-3px); box-shadow: var(--ombre-survol); }
+.tuile h3 { margin-bottom: 14px; color: var(--accent); }
+
+.puce { display: inline-block; font-size: 0.85rem; padding: 4px 12px; border-radius: 999px; background: var(--accent-clair); color: var(--accent-fonce); margin: 0 6px 8px 0; }
+.origine { font-size: 0.85rem; color: var(--texte-2); }
+
+/* Timeline (remplace les sections carrées) */
+.timeline { position: relative; padding-left: 32px; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--accent), var(--accent-clair)); border-radius: 2px; }
+.etape { position: relative; margin-bottom: 28px; }
+.etape:last-child { margin-bottom: 0; }
+.etape::before { content: ""; position: absolute; left: -32px; top: 4px; width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 3px solid var(--accent); box-shadow: 0 0 0 4px var(--accent-clair); }
+.etape.passee::before { border-color: #9db4ef; }
+.etape .periode { font-size: 0.85rem; color: var(--accent); font-weight: 600; }
+.etape h3 { margin: 2px 0 4px; }
+.etape p { color: var(--texte-2); }
+
+/* Statuts AC */
+.bilan { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.statut { background: #fff; border: 1px solid var(--bordure); border-radius: var(--rayon); box-shadow: var(--ombre); padding: 18px 20px; }
+.statut .etiquette { display: inline-flex; align-items: center; gap: 8px; font-family: var(--police-titre); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--c); margin-bottom: 8px; }
+.statut .etiquette::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.statut ul { padding-left: 18px; color: var(--texte-2); font-size: 0.95rem; }
+.rouge { --c: var(--rouge); } .ambre { --c: var(--ambre); } .vert { --c: var(--vert); }
+
+.preuve { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; background: #fff; border: 1px solid var(--bordure); border-radius: 999px; box-shadow: var(--ombre); padding: 12px 22px; }
+.tag { font-family: var(--police-titre); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: var(--accent); color: #fff; padding: 3px 10px; border-radius: 999px; margin-right: 10px; }
+
+.projet { background: #fff; border: 1px solid var(--bordure); border-radius: var(--rayon); box-shadow: var(--ombre); overflow: hidden; transition: transform .2s, box-shadow .2s; }
+.projet:hover { transform: translateY(-3px); box-shadow: var(--ombre-survol); }
+.projet .img { height: 150px; background: var(--accent-clair); display: grid; place-items: center; color: var(--accent-fonce); font-size: 0.9rem; }
+.projet .corps { padding: 20px 22px 22px; }
+.projet p { color: var(--texte-2); margin: 6px 0 12px; }
+
+.nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; background: #fff; border: 1px solid var(--bordure); border-radius: 999px; box-shadow: var(--ombre); padding: 10px 14px 10px 24px; }
+.nav .logo { font-family: var(--police-titre); font-weight: 800; color: var(--accent); text-decoration: none; letter-spacing: 0.04em; }
+.nav ul { list-style: none; display: flex; gap: 4px; flex-wrap: wrap; }
+.nav ul a { display: block; font-family: var(--police-titre); font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; color: var(--texte-2); padding: 8px 14px; border-radius: 999px; }
+.nav ul a.actif { background: var(--accent-clair); color: var(--accent); }
+
+/* ============ MISE EN PAGE DE LA CHARTE ============ */
+.page { max-width: 1040px; margin: 0 auto; padding: 32px 24px 80px; }
+.entete-charte { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
+.entete-charte p { color: var(--texte-2); max-width: 620px; }
+.bloc { padding: 40px 0; border-top: 1px solid var(--bordure); }
+.bloc > .nom { font-family: var(--police-titre); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+.bloc > .note { color: var(--texte-2); font-size: 0.95rem; margin-bottom: 22px; max-width: 680px; }
+.grille-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.grille-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.pile > * + * { margin-top: 18px; }
+.couleur { border-radius: var(--rayon); border: 1px solid var(--bordure); overflow: hidden; background: #fff; box-shadow: var(--ombre); }
+.couleur .ech { height: 70px; }
+.couleur .info { padding: 10px 12px; font-size: 0.85rem; }
+.couleur .info b { display: block; font-family: var(--police-titre); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.couleur code { color: var(--texte-2); }
+.specimen { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 20px; align-items: baseline; padding: 12px 0; border-bottom: 1px dashed var(--bordure); }
+.specimen .meta { font-size: 0.8rem; color: var(--texte-2); font-family: ui-monospace, monospace; }
+
+/* Panneau de réglages */
+.reglages { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--bordure); }
+.reglages .int { max-width: 1040px; margin: 0 auto; padding: 12px 24px; display: flex; gap: 20px; flex-wrap: wrap; align-items: center; font-size: 0.85rem; }
+.reglages label { display: flex; align-items: center; gap: 8px; color: var(--texte-2); }
+.reglages select, .reglages input[type=color] { font: inherit; border: 1px solid var(--bordure); border-radius: 8px; padding: 3px 6px; background: #fff; height: 32px; }
+.reglages input[type=range] { width: 90px; accent-color: var(--accent); }
+.reglages output { min-width: 34px; color: var(--texte); font-weight: 600; }
+.reglages button { font: inherit; font-weight: 600; border: 1px solid var(--bordure); background: #fff; border-radius: 999px; padding: 6px 14px; cursor: pointer; color: var(--accent); }
+#css-sortie { display: none; width: 100%; margin-top: 16px; font-family: ui-monospace, monospace; font-size: 13px; padding: 14px; border-radius: 10px; border: 1px solid var(--bordure); background: var(--fond-section); min-height: 220px; }
+
+@media (max-width: 760px) {
+  .grille-3, .grille-2, .bilan { grid-template-columns: 1fr; }
+  .specimen { grid-template-columns: 1fr; gap: 4px; }
+  h1 { font-size: 1.7rem; }
+  .preuve { border-radius: var(--rayon); }
+}
+</style>
+</head>
+<body>
+
+<div class="reglages">
+  <div class="int">
+    <label>Bleu <input type="color" id="r-accent" value="#1d4ed8"></label>
+    <label>Police du texte
+      <select id="r-police">
+        <option value='"Source Sans 3"'>Source Sans 3 (recommandée)</option>
+        <option value='"Nunito Sans"'>Nunito Sans</option>
+        <option value='"IBM Plex Sans"'>IBM Plex Sans</option>
+        <option value='"Lora"'>Lora (serif)</option>
+        <option value='"Merriweather"'>Merriweather (serif)</option>
+      </select>
+    </label>
+    <label>Taille texte <input type="range" id="r-taille" min="15" max="19" step="1" value="17"><output id="o-taille">17px</output></label>
+    <label>Ombre <input type="range" id="r-ombre" min="0" max="30" step="1" value="12"><output id="o-ombre">12</output></label>
+    <label>Arrondi <input type="range" id="r-rayon" min="0" max="28" step="1" value="14"><output id="o-rayon">14px</output></label>
+    <button id="b-css">Voir les variables CSS</button>
+  </div>
+</div>
+
+<div class="page">
+
+  <div class="entete-charte">
+    <div>
+      <h1>Charte <span class="accent">graphique</span></h1>
+      <p>Tous les éléments réutilisés sur le portfolio, sur une seule page. Les réglages en haut modifient tout en direct. Quand le rendu te plaît, clique sur « Voir les variables CSS » et envoie-moi les valeurs.</p>
+    </div>
+  </div>
+  <textarea id="css-sortie" readonly></textarea>
+
+  <!-- COULEURS -->
+  <section class="bloc">
+    <p class="nom">01 · Couleurs</p>
+    <p class="note">Un seul accent : le bleu. Le reste est blanc, texte quasi noir et bordure grise très légère. Le rouge, l'ambre et le vert servent uniquement aux statuts des apprentissages critiques.</p>
+    <div class="grille-3" id="nuancier"></div>
+  </section>
+
+  <!-- TYPO -->
+  <section class="bloc">
+    <p class="nom">02 · Typographie</p>
+    <p class="note">Titres en Inter, en majuscules, avec un léger espacement des lettres. Texte courant en Source Sans 3 : une police humaniste, plus douce et plus lisible en paragraphe qu'Inter, qui reste dans la même famille visuelle. Trois niveaux de titre seulement, sans sur-titre ni sous-titre.</p>
+    <div class="specimen"><span class="meta">H1 · Inter 800 · 2.2rem</span><h1>Matthieu <span class="accent">Marhadour</span></h1></div>
+    <div class="specimen"><span class="meta">H2 · Inter 700 · 1.35rem</span><h2>Profil technique</h2></div>
+    <div class="specimen"><span class="meta">H3 · Inter 600 · 0.95rem</span><h3>Intégrateur web — Lcom</h3></div>
+    <div class="specimen"><span class="meta" id="meta-texte">Texte · Source Sans 3 · 17px</span><p>Étudiant en BUT Informatique et alternant chez Lcom, je conçois et intègre des sites et applications web, de la maquette jusqu'à la mise en ligne. <b>Le gras</b> sert à souligner un mot clé, et <a href="#" class="lien">un lien ressemble à ceci</a>.</p></div>
+    <div class="specimen"><span class="meta">Texte secondaire</span><p style="color:var(--texte-2)">Texte d'appoint pour les descriptions de projets et les détails.</p></div>
+  </section>
+
+  <!-- NAV + BOUTONS -->
+  <section class="bloc">
+    <p class="nom">03 · Navigation et boutons</p>
+    <p class="note">Barre de navigation flottante en pilule. Boutons arrondis : un plein pour l'action principale, un contour pour le reste.</p>
+    <nav class="nav">
+      <a href="#" class="logo">MM</a>
+      <ul>
+        <li><a href="#" class="actif">Accueil</a></li>
+        <li><a href="#">Compétences</a></li>
+        <li><a href="#">Projets</a></li>
+        <li><a href="#">Parcours</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex; gap:14px; flex-wrap:wrap; margin-top:24px;">
+      <a href="#" class="btn btn-plein">Voir mes compétences</a>
+      <a href="#" class="btn btn-contour">Télécharger mon CV</a>
+    </div>
+  </section>
+
+  <!-- TUILES -->
+  <section class="bloc">
+    <p class="nom">04 · Tuiles (profil technique)</p>
+    <p class="note">Fond blanc, bordure grise très légère, ombre bleutée. Elles se soulèvent au survol.</p>
+    <h2 style="margin-bottom:20px">Profil technique</h2>
+    <div class="grille-3">
+      <div class="tuile"><h3>Front-end</h3><span class="puce">HTML / CSS</span><span class="puce">JavaScript</span><span class="puce">Responsive</span><p class="origine">Alternance Lcom · IUT</p></div>
+      <div class="tuile"><h3>Back-end</h3><span class="puce">PHP</span><span class="puce">SQL</span><span class="puce">MVC</span><p class="origine">Stage Tempora · IUT</p></div>
+      <div class="tuile"><h3>Outils</h3><span class="puce">Git</span><span class="puce">Figma</span><span class="puce">Déploiement</span><p class="origine">Lcom · Tempora · IUT</p></div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="bloc">
+    <p class="nom">05 · Parcours et expériences</p>
+    <p class="note">Plus de blocs carrés : une frise verticale avec des points, sans cadre autour.</p>
+    <div class="grille-2">
+      <div>
+        <h2 style="margin-bottom:20px">Expériences</h2>
+        <div class="timeline">
+          <div class="etape"><span class="periode">2025 — aujourd'hui · Alternance</span><h3>Intégrateur web — Lcom</h3><p>Agence de communication : intégration de sites clients à partir des maquettes.</p></div>
+          <div class="etape passee"><span class="periode">Stage · Brest</span><h3>Développeur — Tempora</h3><p>Application de gestion de prise de rendez-vous.</p></div>
+        </div>
+      </div>
+      <div>
+        <h2 style="margin-bottom:20px">Formation</h2>
+        <div class="timeline">
+          <div class="etape"><span class="periode">2024 — 2027</span><h3>BUT Informatique</h3><p>IUT de Laval, Université du Mans.</p></div>
+          <div class="etape passee"><span class="periode">2021 — 2024</span><h3>Bac général</h3><p>Lycée Robert Garnier, spécialités Maths et NSI.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AC -->
+  <section class="bloc">
+    <p class="nom">06 · Apprentissages critiques</p>
+    <p class="note">Mêmes tuiles que le profil technique ; la couleur du statut n'apparaît que sur l'étiquette.</p>
+    <h3 style="margin-bottom:16px">C1 · AC1 — Élaborer et implémenter les spécifications</h3>
+    <div class="bilan">
+      <div class="statut rouge"><span class="etiquette">Non acquis</span><ul><li>Exigences mal interprétées</li></ul></div>
+      <div class="statut ambre"><span class="etiquette">En cours</span><ul><li>Spécifications partielles</li></ul></div>
+      <div class="statut vert"><span class="etiquette">Acquis</span><ul><li>Spécifications complètes et testées</li></ul></div>
+    </div>
+    <div class="preuve" style="margin-top:18px"><span><span class="tag">SAE</span>Cahier des charges — exigences fonctionnelles</span><a href="#" class="lien">Voir la preuve →</a></div>
+  </section>
+
+  <!-- PROJETS -->
+  <section class="bloc">
+    <p class="nom">07 · Cartes projet</p>
+    <p class="note">Même famille que les tuiles, avec une image en haut.</p>
+    <div class="grille-2">
+      <div class="projet"><div class="img">capture EcoGestUM</div><div class="corps"><h3>EcoGestUM</h3><p>Application web de gestion du recyclage pour l'Université du Mans.</p><a href="#" class="lien">Voir le projet →</a></div></div>
+      <div class="projet"><div class="img">capture Tempora</div><div class="corps"><h3>Prise de rendez-vous — Tempora</h3><p>Application réalisée pendant mon stage à Brest.</p><a href="#" class="lien">En savoir plus →</a></div></div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+  const root = document.documentElement.style;
+  const couleurs = [
+    ['Accent', '--accent'], ['Accent clair', '--accent-clair'], ['Accent foncé', '--accent-fonce'],
+    ['Texte', '--texte'], ['Texte secondaire', '--texte-2'], ['Bordure', '--bordure'],
+    ['Non acquis', '--rouge'], ['En cours', '--ambre'], ['Acquis', '--vert']
+  ];
+  function lire(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
+  function nuancier() {
+    document.getElementById('nuancier').innerHTML = couleurs.map(([n, v]) =>
+      `<div class="couleur"><div class="ech" style="background:var(${v})"></div><div class="info"><b>${n}</b><code>${lire(v)}</code></div></div>`).join('');
+  }
+  function hexRgb(h) { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
+  function melange(h, blanc) { return '#' + hexRgb(h).map(c => Math.round(c + (255 - c) * blanc)).map(c => c.toString(16).padStart(2, '0')).join(''); }
+  function assombrir(h, f) { return '#' + hexRgb(h).map(c => Math.round(c * f)).map(c => c.toString(16).padStart(2, '0')).join(''); }
+
+  function appliquer() {
+    const acc = document.getElementById('r-accent').value;
+    const [r, g, b] = hexRgb(acc);
+    const f = document.getElementById('r-ombre').value / 100;
+    root.setProperty('--accent', acc);
+    root.setProperty('--accent-clair', melange(acc, 0.92));
+    root.setProperty('--accent-fonce', assombrir(acc, 0.6));
+    root.setProperty('--ombre', `0 6px 20px rgba(${r},${g},${b},${f}), 0 1px 3px rgba(${r},${g},${b},${(f / 2).toFixed(3)})`);
+    root.setProperty('--ombre-survol', `0 10px 28px rgba(${r},${g},${b},${(f * 1.6).toFixed(3)})`);
+    const pol = document.getElementById('r-police').value;
+    root.setProperty('--police-texte', `${pol}, system-ui, sans-serif`);
+    const t = document.getElementById('r-taille').value;
+    root.setProperty('--taille-texte', t + 'px');
+    root.setProperty('--rayon', document.getElementById('r-rayon').value + 'px');
+    document.getElementById('o-taille').textContent = t + 'px';
+    document.getElementById('o-ombre').textContent = document.getElementById('r-ombre').value;
+    document.getElementById('o-rayon').textContent = document.getElementById('r-rayon').value + 'px';
+    document.getElementById('meta-texte').textContent = `Texte · ${pol.replace(/"/g, '')} · ${t}px`;
+    nuancier();
+    majCss();
+  }
+  function majCss() {
+    const vars = ['--accent', '--accent-clair', '--accent-fonce', '--texte', '--texte-2', '--bordure', '--rouge', '--ambre', '--vert', '--police-titre', '--police-texte', '--taille-texte', '--ombre', '--ombre-survol', '--rayon'];
+    document.getElementById('css-sortie').value = ':root {\n' + vars.map(v => `  ${v}: ${lire(v)};`).join('\n') + '\n}';
+  }
+  document.querySelectorAll('.reglages input, .reglages select').forEach(el => el.addEventListener('input', appliquer));
+  document.getElementById('b-css').addEventListener('click', () => {
+    const z = document.getElementById('css-sortie');
+    const visible = z.style.display === 'block';
+    z.style.display = visible ? 'none' : 'block';
+    document.getElementById('b-css').textContent = visible ? 'Voir les variables CSS' : 'Masquer les variables CSS';
+    if (!visible) { majCss(); z.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+  });
+  appliquer();
+</script>
+</body>
+</html>

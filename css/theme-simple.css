@@ -1,0 +1,37 @@
+/* =========================================================
+   THÈME « SIMPLE » — blanc et bleu
+   Ne contient que des variables : pour un autre thème
+   (ex. theme-moderne.css), redéfinir ces mêmes variables.
+   ========================================================= */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap");
+
+:root {
+  /* Couleurs */
+  --accent: #1d4ed8;
+  --accent-clair: #edf1fc;
+  --accent-fonce: #112f82;
+
+  --fond: #ffffff;
+  --carte: #ffffff;
+  --texte: #111827;
+  --texte-2: #4b5563;
+  --bordure: #eef0f4;
+
+  --rouge: #b91c1c;
+  --ambre: #b45309;
+  --vert: #15803d;
+
+  /* Typographie */
+  --police-titre: "Inter", system-ui, sans-serif;
+  --police-texte: "Source Sans 3", system-ui, sans-serif;
+  --taille-texte: 17px;
+
+  /* Formes */
+  --ombre: 0 6px 20px rgba(29, 78, 216, 0.12), 0 1px 3px rgba(29, 78, 216, 0.06);
+  --ombre-survol: 0 10px 28px rgba(29, 78, 216, 0.19);
+  --rayon: 14px;
+  --rayon-pilule: 999px;
+
+  /* Lightbox */
+  --voile: rgba(17, 24, 39, 0.6);
+}

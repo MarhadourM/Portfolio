@@ -1,5 +1,5 @@
 <div id="panel-S3-C5-AC2" class="ac-tableau">
-    <h3 class="accent" style="margin-bottom:1.5rem;">AC2 : Planifier les activités et les livrables</h3>
+    <h3 class="titre-ac">AC2 : Planifier les activités et les livrables</h3>
     <div class="grille-bilan">
         <div class="cellule-statut statut-non">
             <span class="statut-label statut-label-non">Non Acquis</span>
@@ -30,7 +30,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">SAE</td>
             <td class="cellule-description"><strong>Cahier des charges</strong> - Estimation du temps nécessaire pour les maquettes pour avoir une planification réaliste</td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
                 <button class="bouton-apercu" onclick="ouvrirImage('/Portfolio/assets/img/planification.png')">
                     <i class="fas fa-eye"> Preuve</i>
                 </button>
@@ -41,7 +41,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">SAE</td>
             <td class="cellule-description"><strong>Phase Développement</strong> - Reunion tous les matins avec l'équipe de sae pour mettre en commun l'avancement et les tâches à réaliser</td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
                 
             </td>
         </tr>

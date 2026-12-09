@@ -1,5 +1,5 @@
 <div id="panel-S3-C6-AC1" class="ac-tableau">
-    <h3 class="accent" style="margin-bottom:1.5rem;">AC1 : Situer son rôle au sein d'une équipe informatique</h3>
+    <h3 class="titre-ac">AC1 : Situer son rôle au sein d'une équipe informatique</h3>
     <div class="grille-bilan">
         <div class="cellule-statut statut-non">
             <span class="statut-label statut-label-non">Non Acquis</span>
@@ -30,7 +30,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">SAE</td>
             <td class="cellule-description"><strong>Ensemble du projet</strong> - Le groupe a très bien fonctionné grace à une participation collective et respectueuse  </td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
             </td>
         </tr>
     </table>

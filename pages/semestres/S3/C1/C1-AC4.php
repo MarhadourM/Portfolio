@@ -1,5 +1,5 @@
 <div id="panel-S3-C1-AC4" class="ac-tableau">
-    <h3 class="accent" style="margin-bottom:1.5rem;">AC4 : Tests & validation</h3>
+    <h3 class="titre-ac">AC4 : Tests & validation</h3>
     <div class="grille-bilan">
         <div class="cellule-statut statut-non">
             <span class="statut-label statut-label-non">Non Acquis</span>
@@ -29,7 +29,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">R3.02 Dev efficace</td>
             <td class="cellule-description">Tests unitaires</td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
                 <button class="bouton-apercu" onclick="ouvrirImage('/Portfolio/assets/img/test.png')">
                     <i class="fas fa-eye"> Preuve</i>
                 </button>

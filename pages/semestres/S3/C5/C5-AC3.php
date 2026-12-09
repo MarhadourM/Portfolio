@@ -1,5 +1,5 @@
 <div id="panel-S3-C5-AC3" class="ac-tableau">
-    <h3 class="accent" style="margin-bottom:1.5rem;">AC3 : Communiquer avec les acteurs du projet</h3>
+    <h3 class="titre-ac">AC3 : Communiquer avec les acteurs du projet</h3>
     <div class="grille-bilan">
         <div class="cellule-statut statut-non">
             <span class="statut-label statut-label-non">Non Acquis</span>
@@ -30,7 +30,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">SAE</td>
             <td class="cellule-description"><strong>Cahier des charges</strong> - Prise de rendez vous avec le client au moment de la creation du cahier des charges</td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
                 
             </td>
         </tr>
@@ -39,7 +39,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">SAE</td>
             <td class="cellule-description"><strong>Phase Développement</strong> - Points reguliers avec l'équipe de developpement</td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
                 
             </td>
         </tr>

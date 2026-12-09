@@ -1,5 +1,5 @@
 <div id="panel-S3-C6-AC2" class="ac-tableau">
-    <h3 class="accent" style="margin-bottom:1.5rem;">AC2 : Communiquer efficacement avec le groupe</h3>
+    <h3 class="titre-ac">AC2 : Communiquer efficacement avec le groupe</h3>
     <div class="grille-bilan">
         <div class="cellule-statut statut-non">
             <span class="statut-label statut-label-non">Non Acquis</span>
@@ -30,7 +30,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">SAE</td>
             <td class="cellule-description"><strong>Ensemble du projet</strong> - communication claire mais j'ai oublier de dire que je faisais une tache et donc on a fait la même chose deux fois  </td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
             </td>
         </tr>
     </table>

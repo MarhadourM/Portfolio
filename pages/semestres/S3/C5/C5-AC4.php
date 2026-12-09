@@ -1,5 +1,5 @@
 <div id="panel-S3-C5-AC4" class="ac-tableau">
-    <h3 class="accent" style="margin-bottom:1.5rem;">AC4 : Évaluer la qualité et maîtriser la conformité</h3>
+    <h3 class="titre-ac">AC4 : Évaluer la qualité et maîtriser la conformité</h3>
     <div class="grille-bilan">
         <div class="cellule-statut statut-non">
             <span class="statut-label statut-label-non">Non Acquis</span>
@@ -30,7 +30,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">SAE</td>
             <td class="cellule-description"><strong>Cahier des charges</strong> - Consultation régulière du cahier des charges pour s'assurer de la conformité du site en  developpement</td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
                 
             </td>
         </tr>
@@ -39,7 +39,7 @@
         <tr class="ligne-preuve">
             <td class="cellule-ressources">SAE</td>
             <td class="cellule-description"><strong>Soutenance</strong> - Consience de la qualite du produit et donc des eventuelles ameliorations</td>
-            <td style="text-align:right;">
+            <td class="cellule-action">
              <button class="bouton-apercu" onclick="ouvrirImage('/Portfolio/assets/img/amelioration.png')">
                     <i class="fas fa-eye"> Preuve</i>
                 </button>   

@@ -1,5 +1,5 @@
 <footer>
-<p class="footer-text"> &copy; 2026 - Portfolio MM • BUT Informatique</p>
+<p class="footer-text">&copy; 2026 · Matthieu Marhadour · BUT Informatique</p>
 </footer>
 
 <!-- Lightbox pour afficher les images -->
@@ -9,7 +9,6 @@
     </div>
 </div>
 
+<script src="/Portfolio/js/script.js"></script>
 </body>
 </html>
-
-<script src="/Portfolio/js/script.js"></script>
