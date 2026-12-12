@@ -47,3 +47,16 @@ php -S localhost:8000
 ```
 
 Puis ouvrir http://localhost:8000.
+
+## Déploiement (GitHub Pages)
+
+GitHub Pages ne sait pas exécuter du PHP : `build.sh` génère donc une version statique du site dans `_site/` (une page HTML par page PHP).
+À chaque push sur `main`, le workflow `.github/workflows/pages.yml` lance ce script et publie le résultat sur https://marhadourm.github.io/Portfolio/.
+
+À faire une seule fois : dans les réglages du dépôt, **Settings → Pages → Source : GitHub Actions**.
+
+Pour tester la version statique en local :
+
+```bash
+./build.sh
+```

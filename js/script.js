@@ -29,6 +29,28 @@ let semestreActif = 3;
             }
         };
 
+        // Niveau 3 (S5, parcours A) : libellés propres à ce niveau
+        const descriptionsNiveau3 = {
+            1: "Adapter des applications sur un ensemble de supports (embarqué, web, mobile, IoT…)",
+            2: "Analyser et optimiser des applications",
+            6: "Manager une équipe informatique"
+        };
+
+        // Compétences évaluées par semestre (parcours A). Absent = toutes.
+        const competencesEvaluees = {
+            5: [1, 2, 6]
+        };
+
+        function mettreAJourOngletsEvalues() {
+            const liste = competencesEvaluees[semestreActif];
+            for (let c = 1; c <= 6; c++) {
+                const tab = document.getElementById('tab-' + c);
+                if (!tab) continue;
+                const inactif = liste && !liste.includes(c);
+                tab.hidden = inactif;
+            }
+        }
+
         function setSemestre(num) {
             semestreActif = num;
             skillActif = 1;  // Réinitialise la compétence à 1
@@ -38,6 +60,7 @@ let semestreActif = 3;
             document.querySelectorAll('.bouton-skill').forEach(b => b.classList.remove('actif'));
             const tab = document.getElementById('tab-1');
             if(tab) tab.classList.add('actif');
+            mettreAJourOngletsEvalues();
             rafraichirAffichageCompetence();
             mettreAJourDescription(1);
         }
@@ -49,19 +72,16 @@ let semestreActif = 3;
             if(tab) tab.classList.add('actif');
             rafraichirAffichageCompetence();
             mettreAJourDescription(num);
-            console.log('setSkill appelé pour competence:', num);
         }
 
         function mettreAJourDescription(skillNum) {
-            console.log('mettreAJourDescription appelé avec:', skillNum);
             const description = descriptionsCompetences[skillNum];
-            console.log('Description trouvée:', description);
             if (description) {
                 const titreElement = document.getElementById('titre-description');
                 const texteElement = document.getElementById('texte-description');
-                console.log('Éléments trouvés - titre:', titreElement, 'texte:', texteElement);
                 if (titreElement) titreElement.textContent = description.titre;
-                if (texteElement) texteElement.textContent = description.description;
+                const texte = semestreActif === 5 && descriptionsNiveau3[skillNum] ? descriptionsNiveau3[skillNum] : description.description;
+                if (texteElement) texteElement.textContent = texte;
             }
         }
 

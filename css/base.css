@@ -218,7 +218,6 @@ a.bouton-menu.actif { background: var(--accent-clair); color: var(--accent); }
 .etape-item h3 { margin: 0.15rem 0 0.3rem; }
 .description-formation { color: var(--texte-2); }
 .description-formation + .description-formation { margin-top: 0.4rem; }
-.liste-missions { color: var(--texte-2); padding-left: 1.1rem; margin-top: 0.4rem; }
 
 /* ---------- Projets ---------- */
 .grille-projets { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
@@ -361,6 +360,9 @@ a.bouton-menu.actif { background: var(--accent-clair); color: var(--accent); }
   border-radius: var(--rayon-pilule);
   padding: 0.45rem 0.9rem;
   cursor: pointer;
+  display: inline-block;
+  text-decoration: none;
+  white-space: nowrap;
 }
 .bouton-apercu i { font-family: var(--police-titre); font-style: normal; }
 .bouton-apercu i::before { font-family: "Font Awesome 6 Free"; font-weight: 900; margin-right: 0.35rem; }
@@ -412,3 +414,20 @@ footer { border-top: 1px solid var(--bordure); margin-top: 3rem; }
   .cellule-ressources, .cellule-action { width: auto; }
 }
 .titre-colonne { margin-bottom: 1.5rem; }
+
+/* Compétence non évaluée sur le semestre affiché : bouton masqué */
+.bouton-skill[hidden] { display: none; }
+
+/* Logos (ex. Entrep') : affichés en entier, centrés, sans être rognés */
+.img-projet.img-logo { object-fit: contain; padding: 1.5rem 2rem; background: var(--carte); border-bottom: 1px solid var(--bordure); }
+
+/* Projets : une colonne sur petit écran */
+@media (max-width: 700px) {
+  .grille-projets { grid-template-columns: 1fr; }
+  .img-projet, .visuel-projet { height: 160px; }
+}
+
+@media (max-width: 700px) {
+  /* Le menu ne reste plus collé en haut sur mobile : il masquait le contenu */
+  .barre-navigation { position: absolute; }
+}

@@ -9,7 +9,7 @@
                     <h1>Matthieu <span class="accent">Marhadour</span></h1>
                     <p class="bio-texte">
                         Étudiant en 3<sup>e</sup> année de <b>BUT Informatique</b> et alternant <b>intégrateur web chez Lcom</b>,
-                        une agence de communication. Je conçois et intègre des sites et applications web, de la maquette jusqu'à la mise en ligne.
+                        une agence de communication. J'y intègre des sites sur WordPress et je développe l'application Regalo.
                     </p>
                     <div class="groupe-boutons">
                         <a href="competences" class="btn btn-plein">Voir mes compétences</a>
@@ -27,16 +27,13 @@
                         <span class="puce">HTML / CSS</span>
                         <span class="puce">JavaScript</span>
                         <span class="puce">Intégration responsive</span>
-                        <span class="puce">Maquette → site</span>
-                        <p class="origine">Alternance Lcom · IUT</p>
+                        <span class="puce">WordPress</span>
                     </div>
                     <div class="tuile">
                         <h3>Back-end</h3>
                         <span class="puce">PHP</span>
                         <span class="puce">SQL</span>
                         <span class="puce">Architecture MVC</span>
-                        <span class="puce">Gestion de rendez-vous</span>
-                        <p class="origine">Stage Tempora · IUT</p>
                     </div>
                     <div class="tuile">
                         <h3>Outils et méthodes</h3>
@@ -44,7 +41,6 @@
                         <span class="puce">Déploiement serveur</span>
                         <span class="puce">Méthodes agiles</span>
                         <span class="puce">Python / ML</span>
-                        <p class="origine">Lcom · Tempora · IUT · Entrep'</p>
                     </div>
                 </div>
             </div>
@@ -54,13 +50,13 @@
                 <h2>Expériences</h2>
                 <div class="timeline-container">
                     <div class="etape-item">
-                        <span class="date-etape">Alternance · en cours</span>
+                        <span class="date-etape">2026 — 2027</span>
                         <h3>Intégrateur web — Lcom</h3>
-                        <p class="description-formation">Agence de communication : intégration des sites de clients à partir des maquettes graphiques.</p>
+                        <p class="description-formation">Agence de communication au Mans : intégration de sites clients sur WordPress et développement de l'application Regalo.</p>
                     </div>
                     <div class="etape-item passee">
-                        <span class="date-etape">Stage · Brest</span>
-                        <h3>Développeur — Tempora</h3>
+                        <span class="date-etape">Mai 2026</span>
+                        <h3>Stage — Tempora, Brest</h3>
                         <p class="description-formation">Développement d'une application de gestion de prise de rendez-vous.</p>
                     </div>
                 </div>
@@ -95,36 +91,36 @@
                     <table class="tableau-analyse">
                         <thead>
                             <tr>
-                                <th>Point sur lequel progresser</th>
-                                <th>Ce qu'il faudrait que je fasse</th>
-                                <th>Ce que j'ai mis en place / je fais déjà</th>
+                                <th>Point à travailler</th>
+                                <th>Où j'en suis cette année</th>
+                                <th>Prochaine étape</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Compétences techniques (langages, outils, projets)</td>
-                                <td>Faire plus de projets personnels, participer à des projets en équipe, demander des retours à des professionnels/enseignants</td>
-                                <td>Participation aux Entrep' (solution de smart maintenance), stage chez Tempora (application de prise de rendez-vous) et alternance chez Lcom où j'intègre des sites clients au quotidien</td>
+                                <td>Compétences techniques</td>
+                                <td>J'ai réalisé des projets personnels et découvert de nombreuses notions techniques, en cours comme en alternance chez Lcom.</td>
+                                <td>Continuer à appliquer en entreprise ce que je découvre en cours, et inversement.</td>
                             </tr>
                             <tr>
-                                <td>Compétences transversales (communication, travail en équipe, organisation)</td>
-                                <td>Travailler en groupe, demander un rôle actif dans les projets, m'entraîner à organiser les tâches</td>
-                                <td>Mise en pratique lors des Entrep', puis en entreprise, au sein des équipes de Tempora et de Lcom</td>
+                                <td>Compétences transversales</td>
+                                <td>Nette progression grâce aux projets de groupe à l'IUT et à la communication au quotidien en entreprise.</td>
+                                <td>Prendre plus souvent un rôle d'organisation dans les projets.</td>
                             </tr>
                             <tr>
-                                <td>Expression orale / présentation de projets</td>
-                                <td>M'inscrire à un atelier de prise de parole, me proposer pour présenter les projets de groupe</td>
-                                <td>Travail sur mon élocution lors des présentations des Entrep', en sortant de ma zone de confort</td>
+                                <td>Expression orale</td>
+                                <td>Ce n'est toujours pas mon point fort, mais je gère mieux une prise de parole quand je l'ai préparée.</td>
+                                <td>Préparer systématiquement mes interventions et saisir les occasions de présenter.</td>
                             </tr>
                             <tr>
-                                <td>Connaissance des opportunités de stage / emploi</td>
-                                <td>Faire une vraie veille : consulter régulièrement les offres, aller aux forums, parler avec le réseau (famille, école)</td>
-                                <td>Recherche menée jusqu'au bout : stage obtenu chez Tempora puis alternance chez Lcom</td>
+                                <td>Projet professionnel</td>
+                                <td>Mon avenir est encore flou : l'arrivée de l'IA a profondément changé le métier de développeur, ce qui m'amène à m'intéresser aussi à d'autres secteurs.</td>
+                                <td>Explorer ces autres secteurs et me renseigner sur les poursuites d'études possibles.</td>
                             </tr>
                             <tr>
-                                <td>Amélioration continue (veille, formations, projets perso)</td>
-                                <td>Bloquer du temps chaque semaine pour lire, se former en ligne et coder des petits projets</td>
-                                <td>Sessions de formation en ligne commencées pendant les Entrep', que je garde régulières pour découvrir de nouvelles technologies</td>
+                                <td>Amélioration continue</td>
+                                <td>Rien n'a changé : je garde du temps pour me former en ligne et découvrir de nouvelles technologies.</td>
+                                <td>Continuer sur ce rythme.</td>
                             </tr>
                         </tbody>
                     </table>
